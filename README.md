@@ -16,11 +16,8 @@ Most of what I ship starts as a real problem in my own setup: an agent needs to 
 | --- | --- |
 | [`KeetCut/orbit-desktop-mcp`](https://github.com/KeetCut/orbit-desktop-mcp) | Native Wayland/Hyprland desktop control and Chrome CDP tools over MCP. A persistent browser-level WebSocket and cached page sessions mean Chrome 144+ prompts for remote debugging once per session, not on every tool call. |
 | [`KeetCut/omarchy-orbit-hud`](https://github.com/KeetCut/omarchy-orbit-hud) | Transparent interactive HUD on Workspace 1 in Omarchy. Clickable workspace/app pills, live AI quota meters, an MPRIS mini-player, and CPU/RAM/GPU stats. |
-
-### Upcoming
-
-- **`orbit-agent-bridge`** — Telegram-to-agent bridge for the Orbit stack. *(in progress)*
-- **`poe2-lab-linux`** — headless PoE2 Lab tooling for Linux. *(in progress)*
+| [`KeetCut/orbit-agent-bridge`](https://github.com/KeetCut/orbit-agent-bridge) | Telegram bridge to a shared local AI CLI server: local faster-whisper voice transcription, automatic DeepSeek fallback, inline `/menu`, and scheduled memory sync. |
+| [`KeetCut/poe2-lab-linux`](https://github.com/KeetCut/poe2-lab-linux) | Native Linux headless LuaJIT runner for Path of Building (PoE 2) using system `libluajit-5.1` for millisecond DPS/EHP/gear simulations without Wine or GUI. |
 
 ## Stack
 
