@@ -2,7 +2,7 @@
 
 **Systems & Automation Engineer.** I build tools that connect Linux desktops, AI agents, and production e-commerce workflows.
 
-Most of what I ship starts as a real problem in my own setup: an agent needs to drive the browser without asking for permission on every tool call, a WooCommerce catalog needs reliable price updates without overwriting manual edits, or Workspace 1 needs to show which AI quota is about to run dry.
+Most of what I ship starts as a real problem in my own setup: two agents need to share a browser session, a WooCommerce catalog needs reliable price updates without overwriting manual edits, or Workspace 1 needs to show which AI quota is about to run dry.
 
 ## What I work on
 
@@ -14,9 +14,9 @@ Most of what I ship starts as a real problem in my own setup: an agent needs to 
 
 | Project | What it does |
 | --- | --- |
-| [`KeetCut/orbit-desktop-mcp`](https://github.com/KeetCut/orbit-desktop-mcp) | Native Wayland/Hyprland desktop control and Chrome CDP tools over MCP. A persistent browser-level WebSocket and cached page sessions mean Chrome 144+ prompts for remote debugging once per session, not on every tool call. |
-| [`KeetCut/omarchy-orbit-hud`](https://github.com/KeetCut/omarchy-orbit-hud) | Transparent interactive HUD on Workspace 1 in Omarchy. Clickable workspace/app pills, live AI quota meters, an MPRIS mini-player, and CPU/RAM/GPU stats. |
-| [`KeetCut/orbit-agent-bridge`](https://github.com/KeetCut/orbit-agent-bridge) | Telegram bridge to a shared local AI CLI server: local faster-whisper voice transcription, automatic DeepSeek fallback, inline `/menu`, and scheduled memory sync. |
+| [`KeetCut/orbit-desktop-mcp`](https://github.com/KeetCut/orbit-desktop-mcp) | 21 tools for Gemini and Codex on Wayland. Arrange three Hyprland windows, take screenshots and drive Chrome through one shared CDP connection. |
+| [`KeetCut/omarchy-orbit-hud`](https://github.com/KeetCut/omarchy-orbit-hud) | Transparent interactive HUD on Workspace 1 in Omarchy. Clickable workspace/app pills, live AI quota meters, an MPRIS player with optional Yandex Music controls, and CPU/RAM/GPU stats. |
+| [`KeetCut/orbit-agent-bridge`](https://github.com/KeetCut/orbit-agent-bridge) | An owner-only Telegram bridge with local voice transcription, Codex mode, DeepSeek fallback, project reports and scheduled memory sync. |
 | [`KeetCut/poe2-lab-linux`](https://github.com/KeetCut/poe2-lab-linux) | Native Linux headless LuaJIT runner for Path of Building (PoE 2) using system `libluajit-5.1` for millisecond DPS/EHP/gear simulations without Wine or GUI. |
 
 ## Stack
